@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "arklyth", "src\arklyth.csproj", "{38833BEA-A7D7-4084-82F6-60C694EC1684}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{5A30AF3E-34D0-4193-B395-09D0F11901E5}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{4542B55F-C9B2-49CE-A51A-C020462AC6B1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{38833BEA-A7D7-4084-82F6-60C694EC1684}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{38833BEA-A7D7-4084-82F6-60C694EC1684}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{38833BEA-A7D7-4084-82F6-60C694EC1684}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{38833BEA-A7D7-4084-82F6-60C694EC1684}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{38833BEA-A7D7-4084-82F6-60C694EC1684} = {5A30AF3E-34D0-4193-B395-09D0F11901E5}
+	EndGlobalSection
+EndGlobal
